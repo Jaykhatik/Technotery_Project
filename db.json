@@ -1,0 +1,73 @@
+{
+  "Admin": [
+    {
+      "email": "khatik@gmail.com",
+      "name": "jay",
+      "password": 12345,
+      "id": "0064"
+    }
+  ],
+  "Products": [
+    {
+      "id": "1",
+      "title": "Wired Headphones",
+      "price": 2999,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/200",
+      "description": "High-quality wireless headphones with noise cancellation.",
+      "rating": 4.5,
+      "stock": 25
+    },
+    {
+      "id": "2",
+      "title": "Smart Watch",
+      "price": 4999,
+      "category": "Electronics",
+      "image": "https://via.placeholder.com/200",
+      "description": "Smart watch with fitness tracking and heart rate monitor.",
+      "rating": 4.2,
+      "stock": 15
+    },
+    {
+      "id": "3",
+      "title": "Men's Casual Shoes",
+      "price": 1999,
+      "category": "Footwear",
+      "image": "https://via.placeholder.com/200",
+      "description": "Comfortable and stylish casual shoes for daily wear.",
+      "rating": 4,
+      "stock": 30
+    },
+    {
+      "id": "4",
+      "title": "Backpack",
+      "price": 1499,
+      "category": "Accessories",
+      "image": "https://via.placeholder.com/200",
+      "description": "Durable backpack suitable for office, travel, or college.",
+      "rating": 4.3,
+      "stock": 20
+    },
+    {
+      "id": "6099",
+      "title": "tea",
+      "price": 50,
+      "category": "Grocesary",
+      "stock": 5
+    },
+    {
+      "id": "128f",
+      "title": "Eggs",
+      "price": 26,
+      "category": "Grocesary",
+      "stock": 5
+    },
+    {
+      "id": "6549",
+      "title": "Lunch-box",
+      "price": 200,
+      "category": "Stationary",
+      "stock": 7
+    }
+  ]
+}
